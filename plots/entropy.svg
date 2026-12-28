@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" font-family="sans-serif" role="img" aria-label="Entropy of the attention weights at each temperature">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="300.0" y="28.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="bold">Entropy, split into each token's -p ln p (nats)</text>
+<line x1="50.0" y1="320.0" x2="470.0" y2="320.0" stroke="#dddddd"/>
+<text x="42.0" y="324.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0</text>
+<line x1="50.0" y1="235.0" x2="470.0" y2="235.0" stroke="#dddddd"/>
+<text x="42.0" y="239.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0.5</text>
+<line x1="50.0" y1="150.0" x2="470.0" y2="150.0" stroke="#dddddd"/>
+<text x="42.0" y="154.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">1</text>
+<line x1="50.0" y1="84.3" x2="470.0" y2="84.3" stroke="#666666" stroke-dasharray="5 4"/>
+<text x="50.0" y="78.3" font-size="11" fill="#666666" text-anchor="start" font-weight="normal">maximum ln 4 = 1.386 (all weights equal)</text>
+<rect x="90.0" y="298.7" width="70.0" height="19.3" fill="#257de0"><title>T=0.5, logit 2: p=0.865, -p ln p=0.125</title></rect>
+<rect x="90.0" y="256.0" width="70.0" height="40.7" fill="#f47230"><title>T=0.5, logit 1: p=0.117, -p ln p=0.251</title></rect>
+<rect x="90.0" y="244.8" width="70.0" height="9.2" fill="#00b894"><title>T=0.5, logit 0: p=0.016, -p ln p=0.066</title></rect>
+<rect x="90.0" y="242.6" width="70.0" height="0.5" fill="#f2a600"><title>T=0.5, logit -1: p=0.002, -p ln p=0.013</title></rect>
+<text x="125.0" y="236.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">H = 0.455</text>
+<text x="125.0" y="338.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="normal">T = 0.5</text>
+<rect x="220.0" y="271.8" width="70.0" height="46.2" fill="#257de0"><title>T=1, logit 2: p=0.644, -p ln p=0.283</title></rect>
+<rect x="220.0" y="213.8" width="70.0" height="56.0" fill="#f47230"><title>T=1, logit 1: p=0.237, -p ln p=0.341</title></rect>
+<rect x="220.0" y="177.7" width="70.0" height="34.2" fill="#00b894"><title>T=1, logit 0: p=0.087, -p ln p=0.213</title></rect>
+<rect x="220.0" y="158.9" width="70.0" height="16.7" fill="#f2a600"><title>T=1, logit -1: p=0.032, -p ln p=0.110</title></rect>
+<text x="255.0" y="152.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">H = 0.948</text>
+<text x="255.0" y="338.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="normal">T = 1</text>
+<rect x="350.0" y="259.1" width="70.0" height="58.9" fill="#257de0"><title>T=2, logit 2: p=0.455, -p ln p=0.358</title></rect>
+<rect x="350.0" y="198.7" width="70.0" height="58.4" fill="#f47230"><title>T=2, logit 1: p=0.276, -p ln p=0.355</title></rect>
+<rect x="350.0" y="147.8" width="70.0" height="48.9" fill="#00b894"><title>T=2, logit 0: p=0.167, -p ln p=0.299</title></rect>
+<rect x="350.0" y="108.3" width="70.0" height="37.5" fill="#f2a600"><title>T=2, logit -1: p=0.102, -p ln p=0.232</title></rect>
+<text x="385.0" y="102.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">H = 1.245</text>
+<text x="385.0" y="338.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="normal">T = 2</text>
+<rect x="490.0" y="140.0" width="12.0" height="12.0" fill="#257de0"><title>logit 2</title></rect>
+<text x="508.0" y="151.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">logit 2</text>
+<rect x="490.0" y="164.0" width="12.0" height="12.0" fill="#f47230"><title>logit 1</title></rect>
+<text x="508.0" y="175.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">logit 1</text>
+<rect x="490.0" y="188.0" width="12.0" height="12.0" fill="#00b894"><title>logit 0</title></rect>
+<text x="508.0" y="199.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">logit 0</text>
+<rect x="490.0" y="212.0" width="12.0" height="12.0" fill="#f2a600"><title>logit -1</title></rect>
+<text x="508.0" y="223.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">logit -1</text>
+</svg>
