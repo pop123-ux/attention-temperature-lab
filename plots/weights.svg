@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="sans-serif" role="img" aria-label="Attention weights at each temperature">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="380.0" y="28.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="bold">Attention weights: same logits, three temperatures</text>
+<line x1="50.0" y1="300.0" x2="740.0" y2="300.0" stroke="#dddddd"/>
+<text x="42.0" y="304.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0</text>
+<line x1="50.0" y1="245.0" x2="740.0" y2="245.0" stroke="#dddddd"/>
+<text x="42.0" y="249.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0.25</text>
+<line x1="50.0" y1="190.0" x2="740.0" y2="190.0" stroke="#dddddd"/>
+<text x="42.0" y="194.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0.5</text>
+<line x1="50.0" y1="135.0" x2="740.0" y2="135.0" stroke="#dddddd"/>
+<text x="42.0" y="139.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0.75</text>
+<line x1="50.0" y1="80.0" x2="740.0" y2="80.0" stroke="#dddddd"/>
+<text x="42.0" y="84.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">1</text>
+<rect x="105.0" y="46.0" width="12.0" height="12.0" fill="#84b9f3"><title>T = 0.5</title></rect>
+<text x="125.0" y="57.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold">T = 0.5</text>
+<rect x="60.0" y="109.7" width="40.0" height="190.3" fill="#84b9f3"><title>T=0.5, logit 2: weight 0.865</title></rect>
+<text x="80.0" y="104.7" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.865</text>
+<text x="80.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">2</text>
+<text x="80.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">4</text>
+<rect x="112.0" y="274.2" width="40.0" height="25.8" fill="#84b9f3"><title>T=0.5, logit 1: weight 0.117</title></rect>
+<text x="132.0" y="269.2" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.117</text>
+<text x="132.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">1</text>
+<text x="132.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">2</text>
+<rect x="164.0" y="296.5" width="40.0" height="3.5" fill="#84b9f3"><title>T=0.5, logit 0: weight 0.016</title></rect>
+<text x="184.0" y="291.5" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.016</text>
+<text x="184.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">0</text>
+<text x="184.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">0</text>
+<rect x="216.0" y="299.5" width="40.0" height="0.5" fill="#84b9f3"><title>T=0.5, logit -1: weight 0.002</title></rect>
+<text x="236.0" y="294.5" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.002</text>
+<text x="236.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">-1</text>
+<text x="236.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">-2</text>
+<rect x="335.0" y="46.0" width="12.0" height="12.0" fill="#257de0"><title>T = 1</title></rect>
+<text x="355.0" y="57.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold">T = 1</text>
+<rect x="290.0" y="158.3" width="40.0" height="141.7" fill="#257de0"><title>T=1, logit 2: weight 0.644</title></rect>
+<text x="310.0" y="153.3" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.644</text>
+<text x="310.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">2</text>
+<text x="310.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">2</text>
+<rect x="342.0" y="247.9" width="40.0" height="52.1" fill="#257de0"><title>T=1, logit 1: weight 0.237</title></rect>
+<text x="362.0" y="242.9" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.237</text>
+<text x="362.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">1</text>
+<text x="362.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">1</text>
+<rect x="394.0" y="280.8" width="40.0" height="19.2" fill="#257de0"><title>T=1, logit 0: weight 0.087</title></rect>
+<text x="414.0" y="275.8" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.087</text>
+<text x="414.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">0</text>
+<text x="414.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">0</text>
+<rect x="446.0" y="292.9" width="40.0" height="7.1" fill="#257de0"><title>T=1, logit -1: weight 0.032</title></rect>
+<text x="466.0" y="287.9" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.032</text>
+<text x="466.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">-1</text>
+<text x="466.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">-1</text>
+<rect x="565.0" y="46.0" width="12.0" height="12.0" fill="#0f4a96"><title>T = 2</title></rect>
+<text x="585.0" y="57.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold">T = 2</text>
+<rect x="520.0" y="199.9" width="40.0" height="100.1" fill="#0f4a96"><title>T=2, logit 2: weight 0.455</title></rect>
+<text x="540.0" y="194.9" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.455</text>
+<text x="540.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">2</text>
+<text x="540.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">1</text>
+<rect x="572.0" y="239.3" width="40.0" height="60.7" fill="#0f4a96"><title>T=2, logit 1: weight 0.276</title></rect>
+<text x="592.0" y="234.3" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.276</text>
+<text x="592.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">1</text>
+<text x="592.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">0.5</text>
+<rect x="624.0" y="263.2" width="40.0" height="36.8" fill="#0f4a96"><title>T=2, logit 0: weight 0.167</title></rect>
+<text x="644.0" y="258.2" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.167</text>
+<text x="644.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">0</text>
+<text x="644.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">0</text>
+<rect x="676.0" y="277.7" width="40.0" height="22.3" fill="#0f4a96"><title>T=2, logit -1: weight 0.102</title></rect>
+<text x="696.0" y="272.7" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">0.102</text>
+<text x="696.0" y="318.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">-1</text>
+<text x="696.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">-0.5</text>
+<text x="380.0" y="360.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">Under each bar: logit (black), then logit / T (grey), which is what softmax sees</text>
+</svg>
