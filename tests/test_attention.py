@@ -51,6 +51,23 @@ class EdgeCases(unittest.TestCase):
                 softmax_attention(logits, t)
 
 
+class Regressions(unittest.TestCase):
+    def test_tiny_temperature_does_not_give_nan(self):
+        self.assertEqual(softmax_attention([1, 2], 1e-320), [0.0, 1.0])
+        self.assertEqual(softmax_attention([2, 2], 1e-320), [0.5, 0.5])
+
+    def test_non_finite_logits_are_rejected(self):
+        for bad in (math.inf, -math.inf, math.nan):
+            for logits in ([bad, 1.0], [1.0, bad], [bad]):
+                with self.assertRaises(ValueError):
+                    softmax_attention(logits, 1.0)
+
+    def test_huge_gap_with_huge_temperature(self):
+        # max - min overflows here, although the scaled gap is only 2
+        low, high = softmax_attention([-1e308, 1e308], 1e308)
+        self.assertAlmostEqual(high / low, math.exp(2))
+
+
 class Plots(unittest.TestCase):
     def test_committed_svgs_match_the_code(self):
         for name, draw in (("weights.svg", weights_svg), ("entropy.svg", entropy_svg)):

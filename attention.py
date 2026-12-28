@@ -11,9 +11,18 @@ def softmax_attention(logits, temperature):
         raise ValueError("logits must not be empty")
     if not (temperature > 0 and math.isfinite(temperature)):
         raise ValueError("temperature must be a positive finite number")
-    scaled = [z / temperature for z in logits]
-    top = max(scaled)  # subtracting it leaves the result unchanged and avoids overflow
-    exps = [math.exp(s - top) for s in scaled]
+    if not all(math.isfinite(z) for z in logits):
+        raise ValueError("logits must be finite numbers")
+    top = max(logits)
+    # Shift by the maximum before dividing, so a tiny temperature cannot give inf - inf.
+    scaled = []
+    for z in logits:
+        gap = z - top
+        if math.isfinite(gap):
+            scaled.append(gap / temperature)
+        else:  # the gap itself overflowed: opposite signs, so dividing first is safe
+            scaled.append(z / temperature - top / temperature)
+    exps = [math.exp(s) for s in scaled]
     total = sum(exps)
     return [e / total for e in exps]
 

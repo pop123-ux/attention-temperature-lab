@@ -41,6 +41,13 @@ and `ln 4 = 1.386` when all four are equal. More precisely, writing `beta = 1 / 
 where `Var_p(z)` is the variance of the logits under the attention weights. It is never
 negative, so raising `T` never lowers entropy. It is zero only when all logits are equal.
 
+## Numerical safety
+
+Logits and temperature must be finite, and the temperature positive; otherwise
+`softmax_attention` raises `ValueError`. This includes `-inf`, so masking a position
+that way is not supported. The maximum logit is subtracted before dividing by `T`,
+which keeps very small temperatures from producing `inf - inf = NaN`.
+
 ## Limits
 
 One hand-picked logit vector, one query, no keys or values. It shows the mechanism; it says
